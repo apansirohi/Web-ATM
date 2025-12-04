@@ -1,0 +1,51 @@
+<!-- src/main/resources/public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VITB ATM System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>VIT B ATM System</h1>
+
+    <div id="login-section">
+        <h2>Login</h2>
+        <label>Card Number</label>
+        <input type="text" id="cardNumber" placeholder="CARD1111">
+        <label>PIN</label>
+        <input type="password" id="pin" placeholder="1234">
+        <button id="loginBtn">Login</button>
+        <p class="hint">Sample: 4 digit Card No. / 4 Digit Password</p>
+        <div id="loginMessage" class="message"></div>
+    </div>
+
+    <div id="dashboard" class="hidden">
+        <h2 id="welcome"></h2>
+
+        <div class="actions">
+            <button onclick="checkBalance()">Balance Inquiry</button>
+            <button onclick="withdraw()">Withdraw</button>
+            <button onclick="fastCash()">Fast Cash (₹1000)</button>
+            <button onclick="showPinChange()">Change PIN</button>
+            <button onclick="miniStatement()">Mini Statement</button>
+            <button onclick="logout()">Logout</button>
+        </div>
+
+        <div id="pinChangeSection" class="hidden pin-change">
+            <h3>Change PIN</h3>
+            <input type="password" id="oldPin" placeholder="Old PIN">
+            <input type="password" id="newPin" placeholder="New PIN">
+            <input type="password" id="confirmPin" placeholder="Confirm New PIN">
+            <button onclick="changePin()">Update PIN</button>
+        </div>
+
+        <div id="result" class="message"></div>
+        <div id="statement"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

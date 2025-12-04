@@ -1,0 +1,17 @@
+﻿# Maven build folder
+/target/
+
+# Java compiled classes
+*.class
+
+# IDE folders
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
